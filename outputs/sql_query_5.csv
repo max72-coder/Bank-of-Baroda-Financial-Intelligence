@@ -1,0 +1,5 @@
+scenario,nim_compression_bps,additional_credit_cost_bps,stressed_pbt_cr,pbt_decline_pct
+Base,0,0,25110.0,0.0
+Mild,10,10,22129.93,11.87
+Moderate,25,25,17659.83,29.67
+Severe,50,50,10209.67,59.34

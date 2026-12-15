@@ -1,0 +1,24 @@
+// Create each measure separately in Power BI Desktop.
+// Input rates are percentage points. Format ratio measures as Percentage.
+Latest Net Profit = CALCULATE(SUM(Annual[net_profit_cr]), Annual[fiscal_year] = 2026)
+
+Latest Gross NPA = DIVIDE(CALCULATE(MAX(Annual[gnpa_pct]), Annual[fiscal_year] = 2026), 100)
+
+Latest NIM = DIVIDE(CALCULATE(MAX(Annual[nim_pct]), Annual[fiscal_year] = 2026), 100)
+
+Latest Credit Deposit Ratio = DIVIDE(CALCULATE(SUM(Annual[global_advances_cr]), Annual[fiscal_year] = 2026), CALCULATE(SUM(Annual[global_deposits_cr]), Annual[fiscal_year] = 2026))
+
+Baseline PBT = CALCULATE(SUM(Annual[profit_before_tax_cr]), Annual[fiscal_year] = 2026)
+
+Implied Earning Assets = DIVIDE(CALCULATE(SUM(Annual[net_interest_income_cr]), Annual[fiscal_year] = 2026), [Latest NIM])
+
+Average Gross Advances = CALCULATE(AVERAGE(Annual[global_advances_cr]), Annual[fiscal_year] IN {2025, 2026})
+
+// Create the disconnected numeric range parameters named NIM Shock and Credit Shock first.
+NII Loss = [Implied Earning Assets] * DIVIDE(SELECTEDVALUE('NIM Shock'[NIM Shock], 25), 10000)
+
+Additional Provisions = [Average Gross Advances] * DIVIDE(SELECTEDVALUE('Credit Shock'[Credit Shock], 25), 10000)
+
+Stressed PBT = [Baseline PBT] - [NII Loss] - [Additional Provisions]
+
+PBT Decline = DIVIDE([Baseline PBT] - [Stressed PBT], [Baseline PBT])

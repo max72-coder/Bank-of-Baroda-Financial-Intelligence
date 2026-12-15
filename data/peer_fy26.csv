@@ -1,0 +1,4 @@
+bank,fiscal_year,net_profit_cr,operating_profit_cr,gnpa_pct,nnpa_pct,crar_pct,global_deposits_cr,global_advances_cr,precision_note,source_ids
+Bank of Baroda,2026,20021,32259,1.89,0.45,15.82,1648487,1429879,Reported crore,S5;S6
+Punjab National Bank,2026,16904,29290,2.95,0.29,17.74,1711000,1259000,Deposits and advances approximate from rounded lakh crore,S7
+Canara Bank,2026,19187,33019,1.84,0.43,17.04,1568678,1237548,Reported crore,S8
