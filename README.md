@@ -2,7 +2,8 @@
 
 **Independent educational banking analytics case study** — not affiliated with Bank of Baroda and not an official risk assessment. Financial data through 30 September 2026; public disclosures accessed 15 December 2026.
 
-![Dashboard preview](outputs/dashboard_preview.png)
+![Dashboard preview]
+E:\Downloads\Bank_of_Baroda_Financial_Intelligence\outputs\dashboard_preview.png
 
 ## Business problem
 How has Bank of Baroda's profitability, asset quality and business scale evolved over FY22–FY26, how does it compare with selected public-sector peers (PNB and Canara Bank), and how sensitive is FY26 pre-tax profit to hypothetical margin compression and extra credit cost?
@@ -63,5 +64,4 @@ No tax changes, balance-sheet response, correlation, recovery dynamics, capital 
 ## Analytical recommendations
 Monitor deposit growth against advance growth and funding costs; examine NIM compression and cost efficiency; compare asset-quality performance with both peers, not a single benchmark; investigate drivers of the half-year profit change before interpreting it as a sustained trend. These are questions for further study, not claims about internal bank operations.
 
-## Reproducibility
-The script checks source IDs, unique keys, positive financial amounts, GNPA >= NNPA, SQL/Python consistency, zero-shock baseline, monotonic loss scenarios and Excel formula caches. It uses no proprietary customer information. Before adding the project to a resume, independently review a source row, run the analysis, and explain the scenario formula. Only claim Power BI/DAX once you have built the PBIX yourself.
+
