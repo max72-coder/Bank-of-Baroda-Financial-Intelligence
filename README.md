@@ -3,7 +3,7 @@
 **Independent educational banking analytics case study** — not affiliated with Bank of Baroda and not an official risk assessment. Financial data through 30 September 2026; public disclosures accessed 15 December 2026.
 
 ![Dashboard preview]
-E:\Downloads\Bank_of_Baroda_Financial_Intelligence\outputs\dashboard_preview.png
+<img width="2345" height="1293" alt="dashboard_preview" src="https://github.com/user-attachments/assets/afffa58f-5f11-4d46-bce6-c6191f662b7e" />
 
 ## Business problem
 How has Bank of Baroda's profitability, asset quality and business scale evolved over FY22–FY26, how does it compare with selected public-sector peers (PNB and Canara Bank), and how sensitive is FY26 pre-tax profit to hypothetical margin compression and extra credit cost?
